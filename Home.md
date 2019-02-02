@@ -24,3 +24,7 @@ Welcome to the SmartGarden wiki!
  - пайка радиокомпонентов
  - основные навыки общения с микроконтроллерами
  - печать ABS пластиком с использованием 3D принтера
+
+Шаги:
+ - [Создать датчик](https://github.com/avkondrat/SmartGarden/wiki/Make-Device)
+ - создать шлюз
