@@ -26,5 +26,5 @@ Welcome to the SmartGarden wiki!
  - печать ABS пластиком с использованием 3D принтера
 
 Шаги:
- - [Создать датчик](https://github.com/avkondrat/SmartGarden/wiki/Make-Device)
- - создать шлюз
+ - [создать датчик](https://github.com/avkondrat/SmartGarden/wiki/Make-Device)
+ - [создать шлюз](https://github.com/avkondrat/SmartGarden/wiki/Make-GateWay)
