@@ -17,7 +17,7 @@ Welcome to the SmartGarden wiki!
 изготовление датчиков и шлюза в соответствии с рекомендациями и материалами данного проекта
 
 Общая архитектура:
-![](SmartGarden/SmartGarden.png)
+![](https://github.com/avkondrat/SmartGarden/blob/master/SmartGarden.png)
 
 Требуемые компетенции:
  - изготовление печатных плат в бытовых условиях
