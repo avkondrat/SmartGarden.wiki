@@ -8,4 +8,8 @@
 
 [Подключение LE1 к малинке.](https://github.com/avkondrat/SmartGarden/blob/master/Device/NRF24LE1_prog_rasp.png)
 
+Для изменения номера датчика необходимо установить [соответствующий байт](https://github.com/avkondrat/SmartGarden/blob/master/Device/device_set_number.png)
+Для изменения времени (в секундах) между передачами необходимо установить [соответствующий байт](https://github.com/avkondrat/SmartGarden/blob/master/Device/device_set_pause.png)
+Для изменений можно использовать HexFiend (mac)
+
 case print files here https://www.thingiverse.com/thing:3401755
